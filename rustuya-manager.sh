@@ -61,7 +61,7 @@ msg_ok "Installed dependencies"
 msg_info "Installing $APP (from git; pulls the pyrustuyabridge prerelease wheel)"
 pct exec "$CTID" -- bash -euc '
 export PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin
-pipx install --pip-args=--pre "git+https://github.com/3735943886/rustuya-manager"
+pipx install "git+https://github.com/3735943886/rustuya-manager"
 mkdir -p /opt/rustuya-manager/data
 '
 msg_ok "Installed $APP"
